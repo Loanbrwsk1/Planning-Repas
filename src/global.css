@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl p-4;
+  }
+  .card-title {
+    @apply text-lg font-bold text-primary;
+  }
+  .btn-primary {
+    @apply bg-accent rounded-xl py-4 items-center;
+  }
+  .btn-primary-text {
+    @apply text-white text-base font-bold;
+  }
+}
